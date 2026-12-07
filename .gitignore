@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Backend
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Local SQLite databases & backup artifacts (never push local data/snapshots)
+*.db
+*.sqlite
+*.sqlite3
+backend/backups/
+backend/tests/test_backups/
+
+# Frontend / Node
+frontend/node_modules/
+node_modules/
+frontend/dist/
+.dist/
+
+# Logs & OS/IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
